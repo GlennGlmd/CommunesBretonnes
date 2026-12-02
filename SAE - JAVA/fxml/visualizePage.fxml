@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.net.URL?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.shape.Line?>
+<?import javafx.scene.text.Font?>
+
+<BorderPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="1000.0" prefWidth="1500.0" xmlns="http://javafx.com/javafx/8.0.171" xmlns:fx="http://javafx.com/fxml/1" fx:controller="controller.Controler">
+   <top>
+      <AnchorPane prefHeight="1013.0" prefWidth="1500.0" BorderPane.alignment="CENTER">
+         <children>
+            <Button fx:id="visualizePageButton" alignment="CENTER" cache="true" contentDisplay="CENTER" layoutX="202.0" layoutY="31.0" mnemonicParsing="false" onAction="#handleVisualizePageButton" prefHeight="53.0" prefWidth="322.0" style="-fx-background-color: A9D6E5; -fx-background-radius: 20;" text="Accueil">
+               <font>
+                  <Font size="22.0" />
+               </font>
+               <stylesheets>
+                  <URL value="@StyleCSS/button.css" />
+                  <URL value="@StyleCSS/button.css" />
+               </stylesheets>
+            </Button>
+            <ImageView fitHeight="149.0" fitWidth="165.0" layoutX="14.0" layoutY="14.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@logo.png" />
+               </image>
+            </ImageView>
+            <Line endX="933.0" endY="4.8076019287109375" layoutX="190.0" layoutY="117.0" startX="-22.041650772094727" startY="4.807609558105469" />
+            <Label alignment="CENTER" contentDisplay="CENTER" graphicTextGap="15.0" layoutX="1100.0" layoutY="21.0" prefHeight="177.0" prefWidth="435.0" text="Infos communes" textAlignment="CENTER">
+               <font>
+                  <Font name="FontAwesome" size="40.0" />
+               </font>
+            </Label>
+            <Button fx:id="visualizePageButton1" alignment="CENTER" cache="true" contentDisplay="CENTER" layoutX="549.0" layoutY="31.0" mnemonicParsing="false" onAction="#handleVisualizePageButton" prefHeight="53.0" prefWidth="322.0" style="-fx-background-color: A9D6E5; -fx-background-radius: 20;" stylesheets="@StyleCSS/button.css" text="Manipuler les données" />
+         </children>
+      </AnchorPane>
+   </top>
+</BorderPane>
